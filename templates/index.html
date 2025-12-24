@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Universal Document Converter</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f4f7;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 380px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 12px;
+        }
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #1e40af;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Document Converter</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" multiple required>
+
+        <select name="conversion">
+            <option value="to_pdf">Any Document → PDF</option>
+            <option value="pdf_to_word">PDF → Word</option>
+        </select>
+
+        <button type="submit">Convert</button>
+    </form>
+</div>
+
+</body>
+</html>
